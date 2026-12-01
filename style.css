@@ -403,6 +403,158 @@ a:focus-visible {
     margin-bottom: 14px;
 }
 
+/* Blog yazısı sayfası */
+.post {
+    max-width: 66ch;
+}
+
+.post-header {
+    margin-bottom: 38px;
+}
+
+.post-header .back-to-blogs {
+    margin-bottom: 30px;
+}
+
+.post-header h2 {
+    margin: 0 0 18px;
+    font-family: var(--serif);
+    font-size: clamp(2.2rem, 5.5vw, 3.4rem);
+    font-weight: 700;
+    letter-spacing: -0.05em;
+    line-height: 1.08;
+}
+
+.post-header h2::after {
+    display: block;
+    width: 78px;
+    height: 7px;
+    margin-top: 22px;
+    border-radius: 999px;
+    background: linear-gradient(90deg, var(--pink), var(--yellow));
+    box-shadow: 82px 0 0 -2px var(--mint), 121px 0 0 -2px var(--purple);
+    content: '';
+}
+
+.post-header .blog-meta {
+    margin: 0;
+}
+
+.post-header .blog-category {
+    color: var(--yellow);
+}
+
+.post-lead {
+    color: var(--text) !important;
+    font-size: 1.12rem !important;
+}
+
+.post p,
+.post li {
+    color: #d9d3e2;
+    font-size: 1.04rem;
+    line-height: 1.9;
+}
+
+.post p {
+    margin: 0 0 20px;
+}
+
+.post h3 {
+    margin: 52px 0 14px;
+    font-family: var(--serif);
+    font-size: 1.5rem;
+    letter-spacing: -0.03em;
+    line-height: 1.3;
+}
+
+.post h4 {
+    margin: 36px 0 10px;
+    font-family: var(--serif);
+    font-size: 1.14rem;
+    line-height: 1.4;
+}
+
+.post strong {
+    color: var(--text);
+}
+
+.post ul,
+.post ol {
+    margin: 0 0 22px;
+    padding-left: 22px;
+}
+
+.post li {
+    margin-bottom: 4px;
+}
+
+.post li::marker {
+    color: var(--pink);
+}
+
+.post blockquote {
+    margin: 26px 0;
+    padding: 14px 18px;
+    border-left: 3px solid var(--yellow);
+    border-radius: 0 10px 10px 0;
+    background: rgba(210, 223, 92, 0.06);
+    font-family: var(--serif);
+    font-style: italic;
+}
+
+.post blockquote p {
+    margin: 0;
+    color: var(--text);
+}
+
+.post code {
+    padding: 1px 6px;
+    border-radius: 5px;
+    background: var(--surface);
+    font-size: 0.9em;
+}
+
+.post pre {
+    overflow-x: auto;
+    margin: 0 0 22px;
+    padding: 16px 18px;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    background: var(--surface);
+    font-size: 0.88rem;
+    line-height: 1.6;
+}
+
+.post pre code {
+    padding: 0;
+    background: none;
+}
+
+.post img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    margin: 28px 0;
+    border-radius: 12px;
+}
+
+.post hr {
+    display: block;
+    width: 100%;
+    height: 1px;
+    margin: 44px 0;
+    border: 0;
+    background: var(--line);
+}
+
+.post-signature {
+    margin-top: 40px !important;
+    color: var(--muted) !important;
+    font-family: var(--serif);
+    font-style: italic;
+}
+
 .social-links {
     display: flex;
     flex-wrap: wrap;
@@ -582,6 +734,17 @@ hr {
         margin-top: 58px;
     }
 
+    .post p,
+    .post li {
+        font-size: 0.98rem;
+        line-height: 1.8;
+    }
+
+    .post h3 {
+        margin-top: 40px;
+        font-size: 1.3rem;
+    }
+
     .lang-switch {
         top: 27px;
         right: 20px;
@@ -637,6 +800,15 @@ hr {
     .blog-list li {
         grid-template-columns: 1fr;
         gap: 4px;
+    }
+
+    .post-header h2 {
+        font-size: 2.1rem;
+    }
+
+    .post-header h2::after {
+        width: 60px;
+        box-shadow: 64px 0 0 -2px var(--mint), 96px 0 0 -2px var(--purple);
     }
 
     .project,
