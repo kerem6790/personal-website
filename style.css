@@ -279,7 +279,7 @@ a:focus-visible {
     font-weight: 800;
 }
 
-.current-dream {
+.current-focus {
     display: inline-flex;
     align-items: center;
     gap: 9px;
@@ -295,7 +295,7 @@ a:focus-visible {
     letter-spacing: 0.015em;
 }
 
-.current-dream::before {
+.current-focus::before {
     color: var(--yellow);
     content: '↳';
 }
